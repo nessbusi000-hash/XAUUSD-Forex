@@ -1,0 +1,6 @@
+# Configuration locale à la machine — jamais versionnée
+.claude/settings.local.json
+
+# Artefacts MetaTrader
+*.ex4
+*.ex5

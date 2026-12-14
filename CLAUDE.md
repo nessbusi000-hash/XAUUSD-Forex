@@ -11,6 +11,11 @@ Les skills installés depuis des sources tierces (`task-observer`,
 `backtesting-frameworks`, et tout skill ajouté ultérieurement) sont des **aides
 méthodologiques**. Ils n'ont aucune autorité sur les décisions de ce dépôt.
 
+Ils sont versionnés dans `.claude/skills/`, à un commit amont épinglé. Provenance,
+audit et procédure de resynchronisation : [`.claude/skills/VENDOR.md`](.claude/skills/VENDOR.md).
+Mise à jour manuelle uniquement — jamais de réinstallation automatique depuis le
+`HEAD` amont.
+
 ### 1.1 Fichiers interdits à l'édition automatique
 
 Un skill ne peut jamais motiver une modification des fichiers suivants. Toute
